@@ -1,15 +1,13 @@
 
 
-# Cauliflower tacos
+# Simple Chicken Tacos
 
-This recipe is taken as an example from https://github.com/sinker/tacofancy/blob/master/full_tacos/cauliflower_tacos.md.
+Quick and easy chicken tacos for any day!
 
-We are avid meat eaters, but these vegetarian tacos are one of our go-tos in
-Peru. If you can make the pickles with Peruvian aji amarillo, please do.
-
-- Roast cauliflower
-- Pickled chilis and vegetables
-- Caramelized red onions
-- Guacamole
-- Yogurt
-- Tortilla of choice, warmed in a dry pan
+- Grilled or cooked chicken breast, sliced
+- Corn or flour tortillas, warmed
+- Shredded lettuce
+- Diced tomatoes
+- Grated cheese
+- Salsa or hot sauce
+- Sour cream

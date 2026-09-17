@@ -84,4 +84,4 @@ changes and verify that you got the files created by other participants.
 
 Make sure that the contributions from other participants are not only on your local repository
 but really also end up in your fork.
-Fork workflow practice
+This change demonstrates the fork and pull request workflow.
